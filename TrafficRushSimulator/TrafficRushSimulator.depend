@@ -1,0 +1,132 @@
+# depslib dependency file v1.0
+1797565159 source:c:\users\dlc\onedrive\documents\grpahics project\trafficrushsimulator\auth.cpp
+	"auth.h"
+	"common.h"
+	"database.h"
+
+1797565204 c:\users\dlc\onedrive\documents\grpahics project\trafficrushsimulator\auth.h
+
+1797565307 c:\users\dlc\onedrive\documents\grpahics project\trafficrushsimulator\common.h
+	<windows.h>
+	<GL/glut.h>
+	<math.h>
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
+1797565421 c:\users\dlc\onedrive\documents\grpahics project\trafficrushsimulator\database.h
+
+1797565295 source:c:\users\dlc\onedrive\documents\grpahics project\trafficrushsimulator\common.cpp
+	"common.h"
+
+1797565373 source:c:\users\dlc\onedrive\documents\grpahics project\trafficrushsimulator\database.cpp
+	"database.h"
+	"sqlite3.h"
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	<string>
+	<vector>
+	<windows.h>
+
+1797566402 c:\users\dlc\onedrive\documents\grpahics project\trafficrushsimulator\sqlite3.h
+	<stdarg.h>
+
+1797565480 source:c:\users\dlc\onedrive\documents\grpahics project\trafficrushsimulator\game.cpp
+	"game.h"
+	"common.h"
+	"scene.h"
+	"vehicles.h"
+	"sound.h"
+	"auth.h"
+	"database.h"
+
+1797565522 c:\users\dlc\onedrive\documents\grpahics project\trafficrushsimulator\game.h
+
+1797565728 c:\users\dlc\onedrive\documents\grpahics project\trafficrushsimulator\scene.h
+
+1797566502 c:\users\dlc\onedrive\documents\grpahics project\trafficrushsimulator\vehicles.h
+
+1797565769 c:\users\dlc\onedrive\documents\grpahics project\trafficrushsimulator\sound.h
+
+1797565567 source:c:\users\dlc\onedrive\documents\grpahics project\trafficrushsimulator\main.cpp
+	"common.h"
+	"game.h"
+	"sound.h"
+	"database.h"
+
+1797565630 source:c:\users\dlc\onedrive\documents\grpahics project\trafficrushsimulator\scene.cpp
+	"scene.h"
+	"common.h"
+	<time.h>
+
+1797565718 source:c:\users\dlc\onedrive\documents\grpahics project\trafficrushsimulator\sound.cpp
+	"sound.h"
+	<stdio.h>
+	<string.h>
+	<windows.h>
+	<mmsystem.h>
+
+1797566462 source:c:\users\dlc\onedrive\documents\grpahics project\trafficrushsimulator\vehicles.cpp
+	"vehicles.h"
+	"common.h"
+
+1797566322 source:c:\users\dlc\onedrive\documents\grpahics project\trafficrushsimulator\sqlite3.c
+	<vxWorks.h>
+	<pthread.h>
+	"mingw.h"
+	"_mingw.h"
+	<stdarg.h>
+	"config.h"
+	<stdint.h>
+	<inttypes.h>
+	<intrin.h>
+	<cmnintrin.h>
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<assert.h>
+	<stddef.h>
+	<TargetConditionals.h>
+	<ctype.h>
+	<time.h>
+	<sys/sysctl.h>
+	<malloc/malloc.h>
+	<libkern/OSAtomic.h>
+	<malloc.h>
+	<pthread.h>
+	"windows.h"
+	<sys/cygwin.h>
+	<errno.h>
+	<process.h>
+	<math.h>
+	<sys/types.h>
+	<sys/stat.h>
+	<fcntl.h>
+	<sys/ioctl.h>
+	<unistd.h>
+	<sys/time.h>
+	<errno.h>
+	<sys/mman.h>
+	<sys/file.h>
+	<sys/param.h>
+	<semaphore.h>
+	<limits.h>
+	<sys/mount.h>
+	<utime.h>
+	<sys/dcmd_blk.h>
+	<sys/statvfs.h>
+	<dlfcn.h>
+	"sqlite_tcl.h"
+	"tcl.h"
+	"sqlite3rtree.h"
+	<ctype.h>
+	<unicode/utypes.h>
+	<unicode/uregex.h>
+	<unicode/ustring.h>
+	<unicode/ucol.h>
+	<unicode/ubrk.h>
+	<unicode/utf16.h>
+	<math.h>
+
